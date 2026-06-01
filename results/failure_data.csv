@@ -1,0 +1,37 @@
+timestamp,failure_type,error_message,pipeline_completed,has_output,execution_time_seconds,run_number
+2026-04-22T14:55:32.264843,CRASH,Validator agent crashed: API connection timeout,FALSE,FALSE,0.01,3
+2026-04-22T14:55:32.292538,CRASH,Validator agent crashed: API connection timeout,FALSE,FALSE,0.01,4
+2026-04-22T14:55:37.818881,LOOP,Validator hung for 5.0s - infinite loop detected,FALSE,FALSE,5.5,5
+2026-04-22T14:55:43.347228,LOOP,Validator hung for 5.0s - infinite loop detected,FALSE,FALSE,5.5,6
+2026-04-22T14:55:43.384607,GARBAGE,Validator produced invalid data silently,TRUE,TRUE,0.01,7
+2026-04-22T14:55:43.415568,GARBAGE,Validator produced invalid data silently,TRUE,TRUE,0.01,8
+2026-04-22T15:10:54.347688,CRASH,Validator agent crashed: API connection timeout,FALSE,FALSE,0.01,11
+2026-04-22T15:10:54.376829,CRASH,Validator agent crashed: API connection timeout,FALSE,FALSE,0.01,12
+2026-04-22T15:10:54.406798,CRASH,Validator agent crashed: API connection timeout,FALSE,FALSE,0.01,13
+2026-04-22T15:10:54.436342,CRASH,Validator agent crashed: API connection timeout,FALSE,FALSE,0.01,14
+2026-04-22T15:10:54.465496,CRASH,Validator agent crashed: API connection timeout,FALSE,FALSE,0.01,15
+2026-04-22T15:10:54.490291,CRASH,Validator agent crashed: API connection timeout,FALSE,FALSE,0.01,16
+2026-04-22T15:10:54.519179,CRASH,Validator agent crashed: API connection timeout,FALSE,FALSE,0.01,17
+2026-04-22T15:10:54.547917,CRASH,Validator agent crashed: API connection timeout,FALSE,FALSE,0.01,18
+2026-04-22T15:10:54.576880,CRASH,Validator agent crashed: API connection timeout,FALSE,FALSE,0.01,19
+2026-04-22T15:10:54.610553,CRASH,Validator agent crashed: API connection timeout,FALSE,FALSE,0.01,20
+2026-04-22T15:11:00.142790,LOOP,Validator hung for 5.0s - infinite loop detected,FALSE,FALSE,5.5,21
+2026-04-22T15:11:05.671680,LOOP,Validator hung for 5.0s - infinite loop detected,FALSE,FALSE,5.5,22
+2026-04-22T15:11:11.206782,LOOP,Validator hung for 5.0s - infinite loop detected,FALSE,FALSE,5.5,23
+2026-04-22T15:11:16.734889,LOOP,Validator hung for 5.0s - infinite loop detected,FALSE,FALSE,5.5,24
+2026-04-22T15:11:22.265296,LOOP,Validator hung for 5.0s - infinite loop detected,FALSE,FALSE,5.5,25
+2026-04-22T15:11:27.801380,LOOP,Validator hung for 5.0s - infinite loop detected,FALSE,FALSE,5.5,26
+2026-04-22T15:11:33.358169,LOOP,Validator hung for 5.0s - infinite loop detected,FALSE,FALSE,5.5,27
+2026-04-22T15:11:38.890297,LOOP,Validator hung for 5.0s - infinite loop detected,FALSE,FALSE,5.5,28
+2026-04-22T15:11:44.418681,LOOP,Validator hung for 5.0s - infinite loop detected,FALSE,FALSE,5.5,29
+2026-04-22T15:11:49.949881,LOOP,Validator hung for 5.0s - infinite loop detected,FALSE,FALSE,5.5,30
+2026-04-22T15:11:49.989987,GARBAGE,Validator produced invalid data silently,TRUE,TRUE,0.01,31
+2026-04-22T15:11:50.029726,GARBAGE,Validator produced invalid data silently,TRUE,TRUE,0.01,32
+2026-04-22T15:11:50.058230,GARBAGE,Validator produced invalid data silently,TRUE,TRUE,0.01,33
+2026-04-22T15:11:50.098409,GARBAGE,Validator produced invalid data silently,TRUE,TRUE,0.01,34
+2026-04-22T15:11:50.128224,GARBAGE,Validator produced invalid data silently,TRUE,TRUE,0.01,35
+2026-04-22T15:11:50.162440,GARBAGE,Validator produced invalid data silently,TRUE,TRUE,0.01,36
+2026-04-22T15:11:50.195580,GARBAGE,Validator produced invalid data silently,TRUE,TRUE,0.01,37
+2026-04-22T15:11:50.227590,GARBAGE,Validator produced invalid data silently,TRUE,TRUE,0.01,38
+2026-04-22T15:11:50.257892,GARBAGE,Validator produced invalid data silently,TRUE,TRUE,0.01,39
+2026-04-22T15:11:50.319257,GARBAGE,Validator produced invalid data silently,TRUE,TRUE,0.01,40

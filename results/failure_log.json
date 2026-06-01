@@ -1,0 +1,434 @@
+[
+  {
+    "timestamp": "2026-04-22T14:55:32.264843",
+    "failure_type": "CRASH",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator agent crashed: API connection timeout. Service unavailable. No fallback configured.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 3
+    }
+  },
+  {
+    "timestamp": "2026-04-22T14:55:32.292538",
+    "failure_type": "CRASH",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator agent crashed: API connection timeout. Service unavailable. No fallback configured.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 4
+    }
+  },
+  {
+    "timestamp": "2026-04-22T14:55:37.818881",
+    "failure_type": "LOOP",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator hung for 5.0s with no output. Detected as infinite loop \u2014 pipeline blocked.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 5
+    }
+  },
+  {
+    "timestamp": "2026-04-22T14:55:43.347228",
+    "failure_type": "LOOP",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator hung for 5.0s with no output. Detected as infinite loop \u2014 pipeline blocked.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 6
+    }
+  },
+  {
+    "timestamp": "2026-04-22T14:55:43.384607",
+    "failure_type": "GARBAGE",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Failure type: garbage",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": true,
+    "metadata": {
+      "run_number": 7
+    }
+  },
+  {
+    "timestamp": "2026-04-22T14:55:43.415568",
+    "failure_type": "GARBAGE",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Failure type: garbage",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": true,
+    "metadata": {
+      "run_number": 8
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:10:54.347688",
+    "failure_type": "CRASH",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator agent crashed: API connection timeout. Service unavailable. No fallback configured.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 11
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:10:54.376829",
+    "failure_type": "CRASH",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator agent crashed: API connection timeout. Service unavailable. No fallback configured.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 12
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:10:54.406798",
+    "failure_type": "CRASH",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator agent crashed: API connection timeout. Service unavailable. No fallback configured.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 13
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:10:54.436342",
+    "failure_type": "CRASH",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator agent crashed: API connection timeout. Service unavailable. No fallback configured.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 14
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:10:54.465496",
+    "failure_type": "CRASH",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator agent crashed: API connection timeout. Service unavailable. No fallback configured.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 15
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:10:54.490291",
+    "failure_type": "CRASH",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator agent crashed: API connection timeout. Service unavailable. No fallback configured.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 16
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:10:54.519179",
+    "failure_type": "CRASH",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator agent crashed: API connection timeout. Service unavailable. No fallback configured.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 17
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:10:54.547917",
+    "failure_type": "CRASH",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator agent crashed: API connection timeout. Service unavailable. No fallback configured.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 18
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:10:54.576880",
+    "failure_type": "CRASH",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator agent crashed: API connection timeout. Service unavailable. No fallback configured.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 19
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:10:54.610553",
+    "failure_type": "CRASH",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator agent crashed: API connection timeout. Service unavailable. No fallback configured.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 20
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:11:00.142790",
+    "failure_type": "LOOP",     
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator hung for 5.0s with no output. Detected as infinite loop \u2014 pipeline blocked.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 21
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:11:05.671680",
+    "failure_type": "LOOP",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator hung for 5.0s with no output. Detected as infinite loop \u2014 pipeline blocked.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 22
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:11:11.206782",
+    "failure_type": "LOOP",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator hung for 5.0s with no output. Detected as infinite loop \u2014 pipeline blocked.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 23
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:11:16.734889",
+    "failure_type": "LOOP",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator hung for 5.0s with no output. Detected as infinite loop \u2014 pipeline blocked.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 24
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:11:22.265296",
+    "failure_type": "LOOP",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator hung for 5.0s with no output. Detected as infinite loop \u2014 pipeline blocked.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 25
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:11:27.801380",
+    "failure_type": "LOOP",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator hung for 5.0s with no output. Detected as infinite loop \u2014 pipeline blocked.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 26
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:11:33.358169",
+    "failure_type": "LOOP",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator hung for 5.0s with no output. Detected as infinite loop \u2014 pipeline blocked.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 27
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:11:38.890297",
+    "failure_type": "LOOP",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator hung for 5.0s with no output. Detected as infinite loop \u2014 pipeline blocked.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 28
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:11:44.418681",
+    "failure_type": "LOOP",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator hung for 5.0s with no output. Detected as infinite loop \u2014 pipeline blocked.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 29
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:11:49.949881",
+    "failure_type": "LOOP",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Validator hung for 5.0s with no output. Detected as infinite loop \u2014 pipeline blocked.",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": false,
+    "metadata": {
+      "run_number": 30
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:11:49.989987",
+    "failure_type": "GARBAGE",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Failure type: garbage",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": true,
+    "metadata": {
+      "run_number": 31
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:11:50.029726",
+    "failure_type": "GARBAGE",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Failure type: garbage",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": true,
+    "metadata": {
+      "run_number": 32
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:11:50.058230",
+    "failure_type": "GARBAGE",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Failure type: garbage",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": true,
+    "metadata": {
+      "run_number": 33
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:11:50.098409",
+    "failure_type": "GARBAGE",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Failure type: garbage",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": true,
+    "metadata": {
+      "run_number": 34
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:11:50.128224",
+    "failure_type": "GARBAGE",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Failure type: garbage",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": true,
+    "metadata": {
+      "run_number": 35
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:11:50.162440",
+    "failure_type": "GARBAGE",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Failure type: garbage",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": true,
+    "metadata": {
+      "run_number": 36
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:11:50.195580",
+    "failure_type": "GARBAGE",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Failure type: garbage",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": true,
+    "metadata": {
+      "run_number": 37
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:11:50.227590",
+    "failure_type": "GARBAGE",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Failure type: garbage",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": true,
+    "metadata": {
+      "run_number": 38
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:11:50.257892",
+    "failure_type": "GARBAGE",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Failure type: garbage",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": true,
+    "metadata": {
+      "run_number": 39
+    }
+  },
+  {
+    "timestamp": "2026-04-22T15:11:50.319257",
+    "failure_type": "GARBAGE",
+    "task": "\nAnalyze the following problem and provide comprehensive insights:\n\"How can organizations improve th",
+    "error": "Failure type: garbage",
+    "execution_time": null,
+    "validation_result": null,
+    "has_output": true,
+    "metadata": {
+      "run_number": 40
+    }
+  }
+]

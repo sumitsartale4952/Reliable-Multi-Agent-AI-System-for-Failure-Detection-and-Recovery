@@ -1,0 +1,6 @@
+
+pyautogen==0.2.35
+langgraph==0.1.19
+google-generativeai>=0.3.0
+python-dotenv==1.0.1
+rich==13.7.1 
